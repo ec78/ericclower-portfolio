@@ -36,6 +36,13 @@ Selected work in product strategy, customer discovery, product adoption, analyti
 
 ---
 
+## Independent Research & Writing
+
+- **[Forecasting Field Notes: Testing Whether New Methods Earn Their Place](forecasting-field-notes.md)**  
+  An open-source research repo and Medium series that tests emerging time-series forecasting methods, including foundation models, hybrids, and online correction, against a shared rolling-origin evaluation with baselines always present. Mixed and null results are reported as findings.
+
+---
+
 ## Product Adoption & Customer Programs
 
 - **[Premium Support and Strategic Customer Onboarding](customer-adoption-programs.md)**  
