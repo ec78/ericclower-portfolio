@@ -108,6 +108,10 @@ A Model Context Protocol server exploring how AI assistants can work with GAUSS 
 
 ---
 
+## Independent Research & Writing
+
+I write publicly about forecasting, econometrics, and AI-assisted workflows, and back the technical posts with open, reproducible code.
+
 ### Forecasting Field Notes: Testing Whether New Methods Earn Their Place
 
 An open-source research repo behind my Medium series on emerging forecasting methods. Each post tests a new method, from foundation models like Chronos-2 to hybrids and online correction, against simple baselines using one shared rolling-origin evaluation harness, with validation-only tuning and runtime recorded alongside accuracy. Mixed and null results get reported as findings.
