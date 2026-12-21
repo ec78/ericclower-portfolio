@@ -8,7 +8,7 @@ description: I help customers, developers, and internal teams get value from com
 
 I help customers, developers, and internal teams get value from complex products faster by connecting onboarding, customer engagement, technical enablement, AI workflows, and analytics with the product and operational strategy behind them.
 
-I am currently **Director of Education Services at IMPLAN**, where I lead a four-person team of subject-matter experts. I own IMPLAN's Premium Support program, an ARR-contributing customer program, and work with Key Account Managers and Customer Success Managers to improve onboarding for strategic customers. I use Salesforce and its API to identify customer and account patterns that shape support content, engagement, and program priorities. I built an AI-assisted workflow with Claude Code to support the modernization of IMPLAN's Support Site, designed and launched an internal AI in the Workplace initiative, and lead API demonstrations and technical enablement, including an evaluation of IMPLAN's MCP server and workflows built on it. My department, now Global Education and Advisory Services, also completes advisory economic analyses for customers. My department is also responsible for internal, external, and revenue-generating customer training, along with the IMPLAN in the Classroom and IMPLAN Certified Economist programs.
+I am currently **Director of Education Services at IMPLAN**, where I lead a four-person team of subject-matter experts. I own IMPLAN's Premium Support program, an ARR-contributing customer program, and work with Key Account Managers and Customer Success Managers to improve onboarding for strategic customers. I use Salesforce and its API to identify customer and account patterns that shape support content, engagement, and program priorities. I built an AI-assisted workflow with Claude Code to support the modernization of IMPLAN's Support Site, designed and launched an internal AI in the Workplace initiative, and lead API demonstrations and technical enablement, including an evaluation of IMPLAN's MCP server and workflows built on it. My department is also responsible for internal, external, and revenue-generating customer training, along with the IMPLAN in the Classroom and IMPLAN Certified Economist programs.
 
 Previously, as **Director of Training and Applications at Aptech Systems**, my role extended well beyond training. For GAUSS, a statistical programming and data analysis platform, I participated in customer discovery and annual release planning, helped prioritize features for a lean development team, evaluated APIs and UX, supported product launches including the GAUSS Machine Learning Library, and championed TSPDLIB, Aptech's first actively supported user-developed open-source library. I continue to advise Aptech in a limited consulting capacity on selected GTM, feature, and product strategy decisions.
 
@@ -61,14 +61,6 @@ Championed Aptech's first actively supported user-developed open-source library,
 Use Salesforce and its API to identify customer patterns and account insights that inform support content, customer engagement, onboarding, and Education Services strategy, alongside program KPIs and an Education Services metrics dashboard.
 
 [Read the case study ->](projects/customer-program-analytics.md)
-
----
-
-### Advisory Economic Impact Analysis
-
-Complete advisory economic footprint and impact studies for customers using IMPLAN and its API, with methodological review, privacy-conscious data preparation, and clear statements of what each analysis does and does not claim.
-
-[Read the case study ->](projects/advisory-economic-analysis.md)
 
 ---
 

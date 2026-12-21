@@ -47,7 +47,7 @@ I created an Education Services metrics dashboard to evaluate program performanc
 
 ### Automation
 
-The Education Services dashboard is generated monthly by a script that pulls from Salesforce, Zendesk, and spreadsheet sources and produces an HTML dashboard and an Excel round-up of recurring-revenue program metrics. I migrated its inputs to a format that works with workflow automation, and I am planning the move to current authentication for Zendesk access.
+The Education Services dashboard is generated monthly by a script that pulls from Salesforce, Zendesk, and spreadsheet sources and produces an HTML dashboard and an Excel round-up of recurring-revenue program metrics. I migrated its inputs to a format that works with workflow automation.
 
 I am also designing a single scheduling tool for Project Consultations that checks a customer's eligibility at the moment of booking, so customers and customer success managers use one process instead of two.
 

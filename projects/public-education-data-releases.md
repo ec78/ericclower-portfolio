@@ -14,7 +14,7 @@ New data only changes how people work when they understand what it is, where it 
 
 ## My role and scope
 
-- **Planned and presented:** public webinars on new IMPLAN data.
+- **Planned and contributed to:** public webinars on new IMPLAN data.
 - **Wrote or planned:** supporting articles with methodology notes and use cases.
 - **Coordinated:** with colleagues who host, research, and build decks for the same sessions.
 
@@ -28,11 +28,11 @@ I prepared a public webinar introducing IMPLAN's European subnational data and s
 
 ### Data center economic impact
 
-I helped build and present two public webinars on data center economic impact, one for a US audience and one for Europe and the Middle East. They share one outline but have audience-specific decks, with British English for the European session. The work grew out of an internal training I led on modeling data centers in IMPLAN, covering themes and best practices.
+I contributed to two public webinars on data center economic impact, one for a US audience and one for Europe and the Middle East. They share one outline but have audience-specific decks, with British English for the European session. The work grew out of an internal training I led on modeling data centers in IMPLAN, covering themes and best practices.
 
 ### Foreign trade data
 
-I wrote the support article introducing IMPLAN's foreign trade data: what it is, where it comes from, how it is built, and use cases that show what it can do. I wrote it in the style of the existing support articles, from the Data Team's methodology description and release notes.
+I contributed to the support article introducing IMPLAN's foreign trade data: what it is, where it comes from, how it is built, and use cases that show what it can do.
 
 ---
 

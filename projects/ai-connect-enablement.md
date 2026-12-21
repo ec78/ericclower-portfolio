@@ -26,14 +26,12 @@ This page covers what I built on top of it: workflows that make it useful for cu
 
 ### A skills file for consistent, responsible customer deliverables
 
-At my director's request, I wrote a skills file for people who use AI Connect to build projects for customers. It sets:
+I wrote a skills file for people who use AI Connect to build projects for customers. It sets:
 
 - IMPLAN branding, or client branding where appropriate, on everything produced
 - A clear demonstration watermark so illustrative work is not mistaken for a finished study
 - A source note stating where modeled inputs came from
 - An approved release process for producing a final, consulting-style version without the watermark
-
-Leadership reviewed and approved it before wider sharing.
 
 ### Orientation prep automation
 
@@ -62,7 +60,6 @@ I reviewed my own AI Connect usage over a month, comparing chat sessions with Cl
 - [API Enablement, Technical Demos, and MCP Evaluation](api-developer-education.md)
 - [AI Workflow Adoption and Enablement](ai-learning-workflow-enablement.md)
 - [AI-Assisted Support Site Modernization](support-site-modernization.md)
-- [Advisory Economic Impact Analysis](advisory-economic-analysis.md)
 
 ---
 
