@@ -66,7 +66,23 @@ Selected work in product strategy, customer discovery, product adoption, analyti
 
 ---
 
+## Advisory & Applied Economics
+
+- **[Advisory Economic Impact Analysis](advisory-economic-analysis.md)**  
+  Advisory economic footprint and impact studies for customers using IMPLAN, with methodological review and privacy-conscious data preparation.
+
+- **[Applied Trade Vulnerability Analysis](applied-trade-analysis.md)**  
+  A Python and IMPLAN API pipeline measuring state-level exposure to foreign trade, presented at a regional science conference and reused for tariff exposure analysis.
+
+- **[Public Education on New IMPLAN Data](public-education-data-releases.md)**  
+  Public webinars and support articles that explain new IMPLAN data, including European subnational regions and data center economic impact.
+
+---
+
 ## Technical Enablement & APIs
+
+- **[AI Connect for Customer Enablement and Demonstration Workflows](ai-connect-enablement.md)**  
+  A skills file for consistent customer deliverables, orientation prep automation, and demonstration projects built on IMPLAN's MCP server.
 
 - **[API Enablement, Technical Demos, and MCP Evaluation](api-developer-education.md)**  
   Lead API demonstrations and developer-oriented enablement at IMPLAN, and evaluated IMPLAN's MCP server with recommendations on usability, performance, and AI-ready knowledge access.

@@ -26,6 +26,12 @@ I approach AI in two connected ways: helping teams adopt AI in their day-to-day 
 
 I designed and launched AI in the Workplace, an internal initiative to help employees apply AI tools in their daily work. It is built around practical adoption rather than abstract discussion.
 
+### Training delivered
+
+- An AI literacy course for IMPLAN's economists, with two branded decks covering how large language models work and how to prompt them, using IMPLAN-specific scenarios.
+- An overview of the AI tools approved for use at IMPLAN for Education Services and Customer Service teams, with deeper sessions on each tool planned.
+- Internal training on AI Connect. See [AI Connect for Customer Enablement and Demonstration Workflows](ai-connect-enablement.md).
+
 ### Focus areas
 
 - **Practical AI adoption:** identifying real tasks where AI tools help and showing how to use them.
@@ -74,6 +80,7 @@ More detail: [AI-Accelerated Workflows](ai-accelerated-workflows.md).
 
 ## Related Projects
 
+- [AI Connect for Customer Enablement and Demonstration Workflows](ai-connect-enablement.md)
 - [AI-Assisted Support Site Modernization](support-site-modernization.md)
 - [API Enablement, Technical Demos, and MCP Evaluation](api-developer-education.md)
 - [AI-Accelerated Workflows](ai-accelerated-workflows.md)
