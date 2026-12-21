@@ -17,7 +17,8 @@ My work in this area spans customer-facing technical enablement and product-side
 ## My role and scope
 
 - **Lead and contribute to:** API education, technical demonstrations, developer-oriented enablement, and customer guidance on technical workflows at IMPLAN.
-- **Evaluated and advised on:** IMPLAN's MCP server, with recommendations on usability, performance, and AI-ready knowledge access. I did not build the MCP server and do not own the MCP product.
+- **Evaluated and advised on:** IMPLAN's MCP server (AI Connect), with recommendations on usability, performance, and AI-ready knowledge access. I did not build the MCP server and do not own the MCP product.
+- **Built on top of it:** workflows for customer enablement and demonstrations. See [AI Connect for Customer Enablement and Demonstration Workflows](ai-connect-enablement.md).
 - **Earlier (Aptech):** helped design, document, and teach user-facing APIs for GAUSS modeling tools.
 
 ---
@@ -67,6 +68,7 @@ My contribution focused on:
 
 ## Related Projects
 
+- [AI Connect for Customer Enablement and Demonstration Workflows](ai-connect-enablement.md)
 - [From Research Code to Usable Software: Modernizing Analytical Libraries with AI-Assisted Development](analytical-library-development.md), including a GAUSS MCP server in development
 - [AI-Assisted Support Site Modernization](support-site-modernization.md)
 - [AI Workflow Adoption and Enablement](ai-learning-workflow-enablement.md)

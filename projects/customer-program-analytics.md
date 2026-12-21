@@ -45,6 +45,12 @@ I created an Education Services metrics dashboard to evaluate program performanc
 - Which investments appear to support onboarding, adoption, or support efficiency?
 - How should future programs and content be prioritized?
 
+### Automation
+
+The Education Services dashboard is generated monthly by a script that pulls from Salesforce, Zendesk, and spreadsheet sources and produces an HTML dashboard and an Excel round-up of recurring-revenue program metrics. I migrated its inputs to a format that works with workflow automation.
+
+I am also designing a single scheduling tool for Project Consultations that checks a customer's eligibility at the moment of booking, so customers and customer success managers use one process instead of two.
+
 ### Program monitoring
 
 The same evidence-driven approach applies to the programs I own, including participation and engagement monitoring for [Premium Support](customer-adoption-programs.md), so gaps can be found and addressed early instead of discovered late.

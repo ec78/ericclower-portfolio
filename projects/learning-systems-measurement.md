@@ -32,6 +32,12 @@ Key workstreams include:
 
 ---
 
+### Automating learning-site updates
+
+I am working on updating IMPLAN's learning site more efficiently through its LMS API, using Claude Code and version control, so course updates can be made, reviewed, and repeated rather than edited by hand one page at a time.
+
+---
+
 ## GAUSS Documentation Modernization
 
 At Aptech, I managed a major documentation modernization effort for GAUSS, moving static PDF-style documentation into a searchable, online-first documentation hub. The documentation system emphasized practical examples, clearer organization, and better self-service for users.
