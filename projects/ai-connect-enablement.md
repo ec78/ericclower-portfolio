@@ -60,6 +60,7 @@ I reviewed my own AI Connect usage over a month, comparing chat sessions with Cl
 - [API Enablement, Technical Demos, and MCP Evaluation](api-developer-education.md)
 - [AI Workflow Adoption and Enablement](ai-learning-workflow-enablement.md)
 - [AI-Assisted Support Site Modernization](support-site-modernization.md)
+- [Advisory Economic Impact Analysis](advisory-economic-analysis.md)
 
 ---
 

@@ -42,6 +42,7 @@ I also write economic impact analyses that a partner PR firm presents to media, 
 
 ## Related Projects
 
+- [Advisory Economic Impact Analysis](advisory-economic-analysis.md)
 - [Public Education on New IMPLAN Data](public-education-data-releases.md)
 - [Forecasting Field Notes](forecasting-field-notes.md)
 

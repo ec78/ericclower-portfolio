@@ -64,6 +64,14 @@ Use Salesforce and its API to identify customer patterns and account insights th
 
 ---
 
+### Advisory Economic Impact Analysis
+
+Complete advisory economic footprint and impact studies for customers using IMPLAN and its API, with methodological review, privacy-conscious data preparation, and clear statements of what each analysis does and does not claim.
+
+[Read the case study ->](projects/advisory-economic-analysis.md)
+
+---
+
 ### AI Connect for Customer Enablement and Demonstration Workflows
 
 Built on IMPLAN's MCP server: a skills file for consistent, labeled customer deliverables, orientation prep automation, and demonstration projects for customer conversations.
